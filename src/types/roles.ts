@@ -1,0 +1,15 @@
+export enum Role {
+  PLATFORM_SUPER_ADMIN = 'PLATFORM_SUPER_ADMIN',
+  PROVIDER_OWNER = 'PROVIDER_OWNER',
+  PROVIDER_ADMIN = 'PROVIDER_ADMIN',
+  COORDINATOR = 'COORDINATOR',
+  TEAM_LEADER = 'TEAM_LEADER',
+  SUPPORT_WORKER = 'SUPPORT_WORKER',
+  PARTICIPANT = 'PARTICIPANT',
+}
+
+export interface UserContext {
+  userId: string;
+  tenantId: string;
+  role: Role;
+}

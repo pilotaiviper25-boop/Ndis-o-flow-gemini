@@ -1,0 +1,5 @@
+{
+  "name": "NDIS FlowOS",
+  "description": "A mobile-first NDIS management platform with AI-assisted operations for providers, coordinators, participants, and support workers.",
+  "requestFramePermissions": ["microphone"]
+}
